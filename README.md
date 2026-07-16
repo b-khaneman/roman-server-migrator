@@ -114,7 +114,7 @@
 
 ```bash
 # On the DESTINATION server
-git clone https://github.com/YOUR_USERNAME/roman-server-migrator.git
+git clone https://github.com/b-khaneman/roman-server-migrator.git
 cd roman-server-migrator
 chmod +x server-migrator.sh
 
@@ -126,7 +126,7 @@ apt update && apt install -y rsync openssh-client
 
 ```bash
 # روی سرور مقصد
-git clone https://github.com/YOUR_USERNAME/roman-server-migrator.git
+git clone https://github.com/b-khaneman/roman-server-migrator.git
 cd roman-server-migrator
 chmod +x server-migrator.sh
 
