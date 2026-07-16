@@ -1,0 +1,36 @@
+# Logs and runtime state (created on target servers)
+*.log
+/var/
+
+# Temp / work directories
+*.tmp
+*.temp
+/tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Secrets — never commit
+.env
+.env.*
+*.pem
+*.key
+id_rsa
+id_ed25519
+credentials.json
+secrets.*
+
+# Backup archives (if copied locally for testing)
+backup-*/
+*.tar.gz
+*.tgz
